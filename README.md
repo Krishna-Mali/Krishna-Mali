@@ -57,19 +57,21 @@ I'm a Computer Engineering student interested in cybersecurity, software develop
 ### Deepfake Shield
 An independently developed project focused on detecting deepfake media and promoting digital media authenticity.
 
+**My Role:** Independent Developer
+
 [View Source Code](https://github.com/Krishna-Mali/deepfake-shield)
 
-### NearCare
-A collaborative healthcare guidance platform developed as part of a group project.
+### NearCare | SSIP Group Project
+A healthcare guidance platform developed as an SSIP group project, featuring both a mobile application and a website.
 
 **My Contribution:** Frontend Design and System Design.
 
-[Explore Project](https://near-cares.vercel.app/)
+[Explore Website](https://near-cares.vercel.app/)
 
 ### DocChat
 A collaborative document-based question-answering platform built using RAG, TF-IDF, and Groq LLM.
 
-**My Contribution:** Frontend Design and System Design.
+**My Contribution:** Frontend Design,System Design and Testing.
 
 [Explore Project](https://docchat-beige-phi.vercel.app/)
 
@@ -90,6 +92,7 @@ A collaborative document-based question-answering platform built using RAG, TF-I
 - **GitHub:** [Krishna-Mali](https://github.com/Krishna-Mali)
 - **LinkedIn:** [root-krishu](https://www.linkedin.com/in/root-krishu/)
 - **X:** [@root_krishu](https://x.com/root_krishu)
+- **Instagram:** [@root_krishu](https://www.instagram.com/root_krishu/)
 
 ---
 
