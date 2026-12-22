@@ -58,9 +58,11 @@ I'm a Computer Engineering student interested in cybersecurity, software develop
 ## 🚀 Featured Projects
 
 ### Deepfake Shield
-An independently developed project focused on detecting deepfake media and promoting digital media authenticity.
+AI-Powered DeepFake Detection Using FastAPI and MobileNetV2
 
-**My Role:** Independent Developer
+An independently developed project focused on AI-powered deepfake detection.
+
+Technologies: Python, FastAPI, TensorFlow, MobileNetV2, HTML, CSS, JavaScript.
 
 [View Source Code](https://github.com/Krishna-Mali/deepfake-shield)
 
