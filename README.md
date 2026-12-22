@@ -67,16 +67,20 @@ Technologies: Python, FastAPI, TensorFlow, MobileNetV2, HTML, CSS, JavaScript.
 [View Source Code](https://github.com/Krishna-Mali/deepfake-shield)
 
 ### NearCare | SSIP Group Project
-A healthcare guidance platform developed as an SSIP group project, featuring both a mobile application and a website.
+AI-Powered Healthcare Guidance Platform
 
-**My Contribution:** Frontend Design and System Design.
+An SSIP group project consisting of a mobile application and website, focused on providing healthcare guidance.
+
+My Contribution: Frontend Design,System Design and Testing.
 
 [Explore Website](https://near-cares.vercel.app/)
 
 ### DocChat
-A collaborative document-based question-answering platform built using RAG, TF-IDF, and Groq LLM.
+Document-Based Question Answering Application
 
-**My Contribution:** Frontend Design,System Design and Testing.
+A collaborative project using Retrieval-Augmented Generation (RAG), TF-IDF, and Groq LLM to enable document-based question answering.
+
+My Contribution: Frontend Design and System Design.
 
 [Explore Project](https://docchat-beige-phi.vercel.app/)
 
@@ -84,7 +88,8 @@ A collaborative document-based question-answering platform built using RAG, TF-I
 
 ## 📜 Learning & Certifications
 
-- Cisco Networking and Cybersecurity Courses
+- Cisco Networking
+- Cisco Operating System
 - IBM SkillsBuild Cybersecurity Learning
 - Cybersecurity Fundamentals
 - Ethical Hacking Fundamentals
