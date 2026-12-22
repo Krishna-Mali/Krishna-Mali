@@ -1,16 +1,98 @@
-## Hi there 👋
+# Hi, I'm Krishna Mali 👋
 
-<!--
-**Krishna-Mali/Krishna-Mali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineering Student | Cybersecurity | Software Development
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student interested in cybersecurity, software development, and building practical technology solutions. I enjoy learning new technologies, solving problems, and turning ideas into functional projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Diploma in Computer Engineering at Government Polytechnic, Himatnagar.
+- 🔐 Exploring Cybersecurity and Information Security.
+- 💻 Interested in Software and Web Development.
+- 🌐 Building knowledge in Computer Networking and Linux.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🚀 Developing practical projects and improving my technical skills.
+- 🤝 Open to meaningful collaborations and open-source opportunities.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Python, C, Java
+
+**Web Development**
+- HTML, CSS
+
+**Database**
+- SQL (Basics)
+
+**Cybersecurity & Networking**
+- Cybersecurity Fundamentals
+- Networking Fundamentals
+- Linux Fundamentals
+
+**Tools & Platforms**
+- Git, GitHub
+- Windows, Linux
+
+---
+
+## 🎯 Areas of Interest
+
+- Cybersecurity & Ethical Hacking
+- Information Security
+- Software Engineering
+- Web Development
+- Artificial Intelligence & Machine Learning
+- Computer Networking
+- Open Source Technologies
+
+---
+
+## 🚀 Featured Projects
+
+### Deepfake Shield
+An independently developed project focused on detecting deepfake media and promoting digital media authenticity.
+
+[View Source Code](https://github.com/Krishna-Mali/deepfake-shield)
+
+### NearCare
+A collaborative healthcare guidance platform developed as part of a group project.
+
+**My Contribution:** Frontend Design and System Design.
+
+[Explore Project](https://near-cares.vercel.app/)
+
+### DocChat
+A collaborative document-based question-answering platform built using RAG, TF-IDF, and Groq LLM.
+
+**My Contribution:** Frontend Design and System Design.
+
+[Explore Project](https://docchat-beige-phi.vercel.app/)
+
+---
+
+## 📜 Learning & Certifications
+
+- Cisco Networking and Cybersecurity Courses
+- IBM SkillsBuild Cybersecurity Learning
+- Cybersecurity Fundamentals
+- Ethical Hacking Fundamentals
+- Technical Workshops and Professional Development Programs
+
+---
+
+## 🤝 Connect With Me
+
+- **GitHub:** [Krishna-Mali](https://github.com/Krishna-Mali)
+- **LinkedIn:** [root-krishu](https://www.linkedin.com/in/root-krishu/)
+- **X:** [@root_krishu](https://x.com/root_krishu)
+
+---
+
+<p align="center">
+  <i>Learn. Build. Improve. Repeat.</i>
+</p>
