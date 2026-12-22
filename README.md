@@ -24,10 +24,10 @@ I'm a Computer Engineering student interested in cybersecurity, software develop
 - Python, C, Java
 
 **Web Development**
-- HTML, CSS
+- HTML, CSS, JavaScript, Bootstrap 
 
 **Database**
-- SQL (Basics)
+- SQL, NoSQL, MongoDB
 
 **Cybersecurity & Networking**
 - Cybersecurity Fundamentals
@@ -37,6 +37,9 @@ I'm a Computer Engineering student interested in cybersecurity, software develop
 **Tools & Platforms**
 - Git, GitHub
 - Windows, Linux
+- Grok API
+- OpenAI API
+- Figma
 
 ---
 
